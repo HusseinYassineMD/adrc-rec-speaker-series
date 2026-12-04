@@ -4,7 +4,7 @@
  */
 
 const STORAGE_KEY = 'adrc-rec-speaker-series-v3';
-const DATA_VERSION = '2026-11-23-v17';
+const DATA_VERSION = '2026-12-04-v18';
 const VERSION_KEY = 'adrc-rec-data-version';
 
 const CONFIG = {

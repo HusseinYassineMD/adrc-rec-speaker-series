@@ -9,8 +9,8 @@
 
   window.fetchSpeakerJson = async function fetchSpeakerJson() {
     const urls = [
-      'data/speakers.json',
-      `${LIVE_SITE}data/speakers.json`,
+      'data/speakers.json?v=2026-12-04-v18',
+      `${LIVE_SITE}data/speakers.json?v=2026-12-04-v18`,
     ];
 
     let lastError = null;

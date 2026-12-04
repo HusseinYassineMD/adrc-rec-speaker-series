@@ -1993,7 +1993,7 @@
         "date": "2026-11-13",
         "title": "Topic TBD",
         "talkType": "",
-        "status": "Booked",
+        "status": "Canceled",
         "semester": "Fall 2026",
         "affiliation": "USC",
         "speakerType": "Internal"
@@ -2009,6 +2009,18 @@
         "semester": "Fall 2026",
         "affiliation": "USC",
         "speakerType": "Internal"
+      },
+      {
+        "id": "2026-2027-34",
+        "name": "Holiday (Thanksgiving)",
+        "email": "",
+        "date": "2026-11-27",
+        "title": "No seminar",
+        "talkType": "",
+        "status": "Holiday",
+        "semester": "Fall 2026",
+        "affiliation": "",
+        "speakerType": ""
       },
       {
         "id": "2026-2027-12",
@@ -2047,6 +2059,30 @@
         "speakerType": "Internal"
       },
       {
+        "id": "2026-2027-35",
+        "name": "Holiday (Christmas)",
+        "email": "",
+        "date": "2026-12-25",
+        "title": "No seminar",
+        "talkType": "",
+        "status": "Holiday",
+        "semester": "Fall 2026",
+        "affiliation": "",
+        "speakerType": ""
+      },
+      {
+        "id": "2026-2027-36",
+        "name": "Holiday (New Year)",
+        "email": "",
+        "date": "2027-01-01",
+        "title": "No seminar",
+        "talkType": "",
+        "status": "Holiday",
+        "semester": "Spring 2027",
+        "affiliation": "",
+        "speakerType": ""
+      },
+      {
         "id": "2026-2027-15",
         "name": "Stefan Schneider",
         "email": "schneids@usc.edu",
@@ -2060,11 +2096,11 @@
       },
       {
         "id": "2026-2027-16",
-        "name": "Anne Hiniker",
+        "name": "Anne Hiniker plus Dr Feigenbaum, CPC",
         "email": "Anne.Hiniker@med.usc.edu",
         "date": "2027-01-15",
         "title": "Topic TBD",
-        "talkType": "",
+        "talkType": "CPC",
         "status": "Booked",
         "semester": "Spring 2027",
         "affiliation": "USC",
@@ -2084,15 +2120,15 @@
       },
       {
         "id": "2026-2027-18",
-        "name": "Open slot",
-        "email": "",
+        "name": "Stan Louie",
+        "email": "slouie@usc.edu",
         "date": "2027-01-29",
         "title": "Topic TBD",
         "talkType": "",
         "status": "Open",
         "semester": "Spring 2027",
-        "affiliation": "",
-        "speakerType": ""
+        "affiliation": "USC",
+        "speakerType": "Internal"
       },
       {
         "id": "2026-2027-19",
@@ -2108,63 +2144,63 @@
       },
       {
         "id": "2026-2027-20",
-        "name": "Open slot",
-        "email": "",
+        "name": "Laila Abdullah",
+        "email": "labdullah@roskampinstitute.org",
         "date": "2027-02-12",
         "title": "Topic TBD",
         "talkType": "",
         "status": "Open",
         "semester": "Spring 2027",
-        "affiliation": "",
-        "speakerType": ""
+        "affiliation": "Roskamp Institute",
+        "speakerType": "External"
       },
       {
         "id": "2026-2027-21",
-        "name": "Open slot",
-        "email": "",
+        "name": "Amy Christensen-Pacheco",
+        "email": "akchrist@usc.edu",
         "date": "2027-02-19",
         "title": "Topic TBD",
         "talkType": "",
         "status": "Open",
         "semester": "Spring 2027",
-        "affiliation": "",
-        "speakerType": ""
+        "affiliation": "USC",
+        "speakerType": "Internal"
       },
       {
         "id": "2026-2027-22",
-        "name": "Open slot",
-        "email": "",
+        "name": "Sarah Ackley",
+        "email": "sarah_ackley@brown.edu",
         "date": "2027-02-26",
         "title": "Topic TBD",
         "talkType": "",
         "status": "Open",
         "semester": "Spring 2027",
-        "affiliation": "",
-        "speakerType": ""
+        "affiliation": "Brown University",
+        "speakerType": "External"
       },
       {
         "id": "2026-2027-23",
-        "name": "Open slot",
-        "email": "",
+        "name": "Marc Vermulst",
+        "email": "vermulst@usc.edu",
         "date": "2027-03-05",
         "title": "Topic TBD",
         "talkType": "",
         "status": "Open",
         "semester": "Spring 2027",
-        "affiliation": "",
-        "speakerType": ""
+        "affiliation": "USC",
+        "speakerType": "Internal"
       },
       {
         "id": "2026-2027-24",
-        "name": "Open slot",
-        "email": "",
+        "name": "Eleanor Hayes-Larson",
+        "email": "hayeslar@usc.edu",
         "date": "2027-03-12",
         "title": "Topic TBD",
         "talkType": "",
         "status": "Open",
         "semester": "Spring 2027",
-        "affiliation": "",
-        "speakerType": ""
+        "affiliation": "USC",
+        "speakerType": "Internal"
       },
       {
         "id": "2026-2027-25",
@@ -2216,11 +2252,11 @@
       },
       {
         "id": "2026-2027-29",
-        "name": "Open slot",
+        "name": "Dr Feigenbaum and Hawes, CPC",
         "email": "",
         "date": "2027-04-16",
         "title": "Topic TBD",
-        "talkType": "",
+        "talkType": "CPC",
         "status": "Open",
         "semester": "Spring 2027",
         "affiliation": "",
@@ -2277,6 +2313,6 @@
     ]
   },
   "_meta": {
-    "lastUpdated": "2026-11-23T10:10:02-08:00"
+    "lastUpdated": "2026-12-04T07:05:00-08:00"
   }
 }
