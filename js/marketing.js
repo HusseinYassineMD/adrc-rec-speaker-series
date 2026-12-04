@@ -11,8 +11,6 @@ const CONFIG = {
   defaultMeetingTime: '1:00 P.M. – 2:00 P.M. PST',
   marketingContactName: 'Aishwarya',
   marketingContactEmail: '',
-  coordinatorName: 'Sahar Nikkhah Bahrami',
-  coordinatorEmail: 'nikkhahb@usc.edu',
 };
 
 let data = {};

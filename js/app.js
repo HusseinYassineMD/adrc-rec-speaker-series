@@ -10,7 +10,6 @@ const VERSION_KEY = 'adrc-rec-data-version';
 const CONFIG = {
   recordingsAccessUrl: 'https://uscedu-my.sharepoint.com/shared?listurl=https%3A%2F%2Fuscedu%2Dmy%2Esharepoint%2Ecom%2Fpersonal%2Fchangell%5Fusc%5Fedu%2FDocuments&e=5%3A7cf79c4a1354421c8bb8c7cabf18356c&sharingv2=true&fromShare=true&at=9&id=%2Fpersonal%2Fchangell%5Fusc%5Fedu%2FDocuments%2FNeurobehavior%20Conference%2FADRC%20REC%20Training%20Core&FolderCTID=0x0120005B95EFCE83E1EC4585EE44F71B3E15D4',
   recordingsContactEmail: 'nikkhahb@usc.edu',
-  recordingsContactName: 'Sahar Nikkhah Bahrami',
   adrcWebsiteUrl: 'https://adrc.usc.edu/seminars/',
   liveSiteUrl: 'https://husseinyassinemd.github.io/adrc-rec-speaker-series/',
 };
@@ -772,7 +771,7 @@ function bindEvents() {
       'Hello,\n\nI would like to request access to ADRC REC seminar recordings.\n\nName:\nAffiliation:\nTalk date or speaker (if known):\n\nThank you.'
     );
     recordingsLink.href = `mailto:${CONFIG.recordingsContactEmail}?subject=${subject}&body=${body}`;
-    recordingsLink.title = `Email ${CONFIG.recordingsContactName} to request access`;
+    recordingsLink.title = 'Request access to recordings';
   }
 
   document.getElementById('btn-add-entry').addEventListener('click', () => openModal(currentYear));
